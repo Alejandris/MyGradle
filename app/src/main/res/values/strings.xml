@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MyGradle</string>
+    <string name="tvTitle">Listado de TODOS (API JSONPlacehlder)</string>
+</resources>
